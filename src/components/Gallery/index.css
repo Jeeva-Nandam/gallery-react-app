@@ -1,0 +1,36 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.app-container{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  
+}
+.heading{
+    text-align: center;
+    font-style: italic;
+    
+}
+.gallery{
+    padding: 20px;
+}
+@media screen and (max-width : 768px) {
+    .gallery{
+        height: 100vh;
+    }
+    .image{
+       display: block;
+  width: 100%;
+  max-width: 600px; /* optional but recommended */
+  margin: 20px auto;
+    }
+    .app-container{
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    
+}
